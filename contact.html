@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pati On Koté - Contact</title>
+    <link rel="icon" type="image/png" href="./assets/Logo Pati on koté.png">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" type="text/css" href="./css/contact.css">
+    <link rel="stylesheet" href="./css/loading.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <script src="./js/index.js"></script>
+</head>
+
+<body>
+
+    <!-- Loader -->
+    <div class="loader-container" id="loader">
+        <img src="./assets/logo2.gif" alt="Chargement…" class="globe">
+        <div class="loading-text">Chargement</div>
+    </div>
+
+
+    <div class="main-container">
+        <header>
+            <a href="#" class="logo"><img src="./assets/Logo Pati on koté.png" alt="Logo"></a>
+            <nav>
+                <ul>
+                    <li><a href="index.php"><i class='bx bxs-home'></i> <strong>Accueil</strong></a></li>
+                    <li><a href="voyages.php"><i class='bx bxs-plane-alt'></i> <strong>Nos Voyages</strong></a></li>
+                    <li><a href="reservation.php"><i class='bx bxs-calendar'></i> <strong>Réservation</strong></a></li>
+                    <li><a href="contact.html" id="here"><i class='bx bxs-chat'></i> <strong>Contact</strong></a></li>
+                </ul>
+            </nav>
+
+            <div class="authentification">
+                <!-- Boutons visibles uniquement si l'utilisateur N'EST PAS connecté -->
+                <div id="guest-buttons">
+                    <a href="inscription.html" class="btn-register"><i class='bx bx-user-plus'></i> S'inscrire</a>
+                    <a href="connexion.html" class="btn-login"><i class='bx bx-log-in'></i> Se connecter</a>
+                </div>
+
+                <!-- Menu utilisateur (caché par défaut) -->
+                <div id="user-menu" class="hidden">
+                    <span id="user_nom"></span>
+                    <div class="dropdown">
+                        <button class="btn-drop"><i class='bx bx-chevron-down'></i></button>
+                        <div class="dropdown-content">
+                            <a href="dashboard.php"><i class='bx bx-user'></i> Espace Client</a>
+                            <a href="deconnexion.php"><i class='bx bx-log-out'></i> Déconnexion</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="contact">
+            <div class="section-title">
+                <h1>Kriyé Nou</h1>
+            </div>
+            <!--Formulaire de contact-->
+            <div class="container">
+                <form action="contact.php" method="post">
+
+                    <div class="form-group">
+                        <label for="nom">Nom aw</label>
+                        <input type="text" id="nom" name="nom" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Adrès imèl aw</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="msg">Kisa ou vlé di nou ?</label>
+                        <textarea id="msg" name="msg" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-send">Voyé'y</button>
+                </form>
+        </section>
+    </div>
+
+    <!--Footer start-->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3><i class='bx bxs-plane-alt'></i> À propos</h3>
+                <p>Pati On Koté est votre compagnon de voyage idéal, dédié à rendre vos escapades plus simples,
+                    accessibles et inoubliables.</p>
+                <p>Que vous rêviez d’une aventure exotique, d’un city trip ou d’une évasion détente, nous vous
+                    accompagnons à chaque étape pour une expérience sans souci.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3><i class='bx bxs-map'></i> Nos services</h3>
+                <ul>
+                    <li><a href="#">Réservation de vols et d’hébergements</a></li>
+                    <li><a href="#">Organisation de circuits et excursions</a></li>
+                    <li><a href="#">Conseils et accompagnement voyage</a></li>
+                    <li><a href="#">Assistance et support 24/7</a></li>
+                    <li><a href="#">Offres exclusives et bons plans</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3><i class='bx bxs-chat'></i> Contact</h3>
+                <p><i class='bx bxs-envelope'></i> contact@pationkoté.com</p>
+                <p><i class='bx bxs-phone'></i> +33 6 XX XX XX XX</p>
+                <p><i class='bx bx-world'></i> Disponible partout dans le monde !</p>
+
+                <div class="logos-sociaux">
+                    <a href="https://www.instagram.com" aria-label="Instagram"><i class='bx bxl-instagram-alt'></i></a>
+                    <a href="https://www.facebook.com" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
+                    <a href="https://www.twitter.com" aria-label="Twitter"><i class='bx bxl-twitter'></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            &copy; 2025 Pati On Koté. Tous droits réservés.
+        </div>
+    </footer>
+
+    <!-- Script pour masquer le loader et afficher le contenu -->
+    <!-- Script pour masquer le loader et afficher le contenu -->
+    <script>
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('loader').style.display = 'none';
+            }, 2000);
+        });
+    </script>
+</body>
+
+</html>

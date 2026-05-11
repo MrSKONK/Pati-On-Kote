@@ -1,0 +1,203 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script&family=Poppins:wght@400;600;700&display=swap');
+
+:root 
+{
+    /*Charte Graphique*/
+    --color-black: black;
+    --color-white: white;
+}
+        
+*
+{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+body 
+{
+    line-height: 1.5;
+    font-size: 16px;
+    overflow-x: hidden;
+}
+
+.btn-link 
+{
+    position: absolute;
+    top:300px ;
+    left: 20px;
+    background: var(--color-black);
+    color: var(--color-white);
+    text-decoration: 0;
+    padding: 10px 25px;
+    border-radius: 20px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.btn-link:hover
+{
+    transform: scale(1.05);
+}
+
+.error 
+{
+    color: red;
+    text-align: center;
+    font-size: 14px;
+    transition: 0.5s;
+    animation: anime 0.5s ease-out;
+    margin-bottom: 20px;
+}
+
+/*Error animation*/
+@keyframes anime 
+{
+    from 
+    {
+        transform: translateY(-50px);
+    }
+}
+
+form 
+{
+    position: absolute;
+    left: 600px;
+    background-color: var(--color-white);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    border-radius: 6px;
+    width: 350px;
+}
+
+label 
+{
+    margin-bottom: 10px;
+}
+
+::-webkit-file-upload-button 
+{
+    background: var(--color-black);
+    color: var(--color-white);
+    padding: 5px 15px;
+    border-radius: 20px;
+    border: 0;
+    margin-left: 5px;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+::-webkit-file-upload-button:hover
+{
+    transform: scale(1.05);
+}
+
+input , textarea 
+{
+    margin-bottom: 7px;
+    padding: 10px;
+    resize: none;
+    outline: 0;
+    border-radius: 6px;
+}
+
+input[type='file']
+{
+    padding: 10px 0;
+}
+
+input[type="submit"]
+{
+    margin-bottom: 0;
+    background: var(--color-black);
+    color: var(--color-white);
+    border: 0;
+}
+
+.upload
+{
+    border-top: 1px solid var(--color-black);
+}
+
+/*Liste.php*/
+.images
+{
+    border-top: 1px solid var(--color-black);
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit , 20rem);
+    justify-content: center;
+    padding: 20px;
+    margin-bottom: 50px;
+    width: 100%;
+    gap: 20px;
+}
+
+
+.box 
+{
+    width: 300px;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 6px;
+    position: relative;
+}
+
+.img_principal 
+{
+    width: 100%;
+    object-fit: cover;
+    height: 200px;
+    border-radius: 6px;
+}
+
+.delete_btn 
+{
+    position: absolute;
+    top: 0px;
+    left: 277px;
+    color: var(--color-black);
+}
+
+.delete_btn:hover
+{
+    color: red;
+    transition: 0.5s;
+}
+
+a.btn.add.photo 
+{
+    position: absolute;
+    top: 400px;
+    left: 1300px;
+    color: var(--color-white);
+    background-color: var(--color-black);
+    padding: 5px 10px;
+    border-radius: 20px;
+    transition: 0.5s;
+    text-decoration: none;
+}
+
+a.btn.add.photo:hover 
+{
+    font-size: 18px;
+    
+}
+
+
+.box div 
+{
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.vide_message 
+{
+    font-size: 15px;
+    color:#fff;
+}
