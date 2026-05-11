@@ -21,16 +21,16 @@ if (ENVIRONMENT === 'production') {
 if (!defined('DB_HOST')) {
     if (ENVIRONMENT === 'development') {
         // Configuration locale (WAMP)
-        define('DB_HOST', 'localhost');
-        define('DB_NAME', 'voyage');
-        define('DB_USER', 'root');
+        define('DB_HOST', '');
+        define('DB_NAME', '');
+        define('DB_USER', '');
         define('DB_PASS', '');
     } else {
         // Configuration production (Alwaysdata)
-        define('DB_HOST', 'mysql-mrchampagne-myportfolio.alwaysdata.net');
-        define('DB_NAME', 'mrchampagne-myportfolio_projetvoyage');
-        define('DB_USER', '385440');
-        define('DB_PASS', 'MyWebSite971*');
+        define('DB_HOST', '');
+        define('DB_NAME', '');
+        define('DB_USER', '');
+        define('DB_PASS', '');
     }
 }
 
